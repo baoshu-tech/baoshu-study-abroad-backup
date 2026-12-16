@@ -1,0 +1,50 @@
+name: Publish backup website
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    outputs:
+      artifact-id: ${{ steps.package.outputs.artifact_id }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Assemble website
+        run: |
+          mkdir _site
+          cp index.html *.css *.js _site/
+          for n in 1 2 3 4; do unzip -q "assets-$n.zip" -d _site; done
+          test ! -e _site/assets/study-service/mentor-consult.png
+      - uses: actions/upload-pages-artifact@v4
+        id: package
+        with:
+          path: _site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      actions: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Wait for the Pages artifact
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ARTIFACT_ID: ${{ needs.build.outputs.artifact-id }}
+        run: |
+          for attempt in {1..12}; do
+            if gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$ARTIFACT_ID" --silent; then exit 0; fi
+            sleep 5
+          done
+          exit 1
+      - uses: actions/deploy-pages@v5
+        id: deployment
