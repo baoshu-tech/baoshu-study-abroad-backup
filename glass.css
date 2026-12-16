@@ -1,0 +1,264 @@
+/* Burgundy glass, warm highlights and mobile-first bento surfaces. */
+:root {
+  --glass-edge: rgba(246, 211, 188, .17);
+  --glass-fill: linear-gradient(135deg, rgba(123, 46, 68, .49), rgba(51, 14, 29, .70));
+  --glass-inner: linear-gradient(135deg, rgba(255, 229, 210, .065), rgba(255, 229, 210, .022));
+  --glass-shadow: 0 16px 42px rgba(14, 2, 10, .19), inset 0 1px 0 rgba(255, 235, 215, .06);
+}
+html { scroll-padding-top: 118px; }
+body.glass-theme {
+  background-color: #260912;
+  background-image: radial-gradient(ellipse at 2% 12%, #9e304955 0, transparent 43%), radial-gradient(ellipse at 97% 37%, #6a315c4a 0, transparent 41%), radial-gradient(ellipse at 22% 92%, #ab674025 0, transparent 37%);
+  background-attachment: fixed;
+  color: #fff2e5;
+}
+.glass-theme .site-header {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 15px 20px;
+  height: 70px;
+  background: transparent;
+}
+.glass-theme .brand-mark {
+  background: linear-gradient(135deg, #f7e0bc, #d6aa84);
+  box-shadow: 0 3px 14px #14050d3b, inset 0 1px 0 #fff8;
+}
+.glass-theme .main-nav {
+  top: 8px;
+  margin: 0 14px;
+  padding: 6px;
+  gap: 3px;
+  background: linear-gradient(120deg, #602538d9, #35111fd9);
+  border: 1px solid var(--glass-edge);
+  border-radius: 22px;
+  box-shadow: 0 8px 25px #10030b26, inset 0 1px 0 #f3d4b90b;
+  -webkit-backdrop-filter: blur(20px) saturate(125%);
+  backdrop-filter: blur(20px) saturate(125%);
+}
+.glass-theme .main-nav a { border-radius: 15px; min-height: 37px; color: #d4b7bf; }
+.glass-theme .main-nav a[aria-current] {
+  color: #ffe8c4;
+  background: linear-gradient(135deg, #db9b6d24, #efc3a50c);
+  box-shadow: inset 0 0 0 1px #eac3a42b;
+}
+.glass-theme .main-nav a[aria-current]::after { display: none; }
+.glass-theme .page:not(.welcome-screen) {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 14px;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 14px 14px 28px;
+}
+.glass-theme .page:not(.welcome-screen) > * { min-width: 0; }
+.glass-theme .page > :is(.section, .page-intro, .svip-hero) {
+  position: relative;
+  isolation: isolate;
+  min-width: 0;
+  margin: 0 !important;
+  padding: 25px 20px !important;
+  border: 1px solid var(--glass-edge) !important;
+  border-radius: 27px;
+  background: var(--glass-fill) !important;
+  box-shadow: var(--glass-shadow);
+  -webkit-backdrop-filter: blur(20px) saturate(115%);
+  backdrop-filter: blur(20px) saturate(115%);
+}
+.glass-theme .page > .page-intro {
+  padding-top: 28px !important;
+  padding-bottom: 27px !important;
+  background: linear-gradient(120deg, #95344d68, #47203b4a 65%, #a16d4023) !important;
+}
+.glass-theme .page-intro h1 { font-size: 34px; line-height: 1.35; letter-spacing: -.7px; margin: 12px 0 13px; }
+.glass-theme .page-intro p { font-size: 12px; line-height: 1.9; }
+.glass-theme .eyebrow { color: #dcba94; font-size: 9px; letter-spacing: 1.6px; }
+.glass-theme .section-heading { margin-bottom: 24px; }
+.glass-theme .section-heading h2 { font-size: 25px; line-height: 1.45; letter-spacing: -.6px; }
+.glass-theme .section-heading > p { font-size: 11px; line-height: 1.9; }
+.glass-theme .page :is(p, dd) { color: #d3b9c0; }
+.glass-theme .page :is(h3, h4) { color: #fff0df; }
+.glass-theme .page .source-note { color: #b898a4; font-size: 10px; line-height: 1.8; }
+
+/* Photographic stories remain compact and distinct inside their glass box. */
+.glass-theme #page-about .personal-awards h2 { font-size: 23px; }
+.glass-theme .forbes-gallery { margin-top: 30px; }
+.glass-theme .forbes-gallery .award-photo { border-color: #f2d7b9; box-shadow: 0 10px 22px #16030f70; }
+.glass-theme .other-awards { border-color: #ecc5ad1f; scrollbar-color: #be8d97 #471b2a; }
+.glass-theme .other-award { flex-basis: 124px; }
+.glass-theme .other-award > .award-photo { height: 83px; border: 1px solid #ffe9d13b; border-radius: 9px; }
+.glass-theme .other-award h3 { font-size: 11px; }
+.glass-theme .other-award-copy { padding: 10px 3px 0; }
+.glass-theme .press-feature {
+  padding: 16px;
+  grid-template-columns: minmax(0, .7fr) minmax(0, 1.3fr);
+  gap: 14px;
+  background: var(--glass-inner);
+  border: 1px solid #f0c9af1a;
+  border-radius: 19px;
+}
+.glass-theme .press-feature + .press-feature { margin-top: 13px; }
+.glass-theme .press-cover { max-width: 180px; border-radius: 8px; overflow: hidden; box-shadow: 0 5px 18px #13050c24; }
+.glass-theme .press-copy h3 { font-size: 14px; line-height: 1.7; margin: 0 0 11px; }
+.glass-theme .page .press-quote { color: #d6c0c6; font-size: 10px; line-height: 1.95; margin-bottom: 14px; }
+.glass-theme .press-read {
+  min-height: 44px;
+  padding: 8px 10px;
+  border: 1px solid #edcc9d42;
+  border-radius: 11px;
+  background: linear-gradient(120deg, #f5d7ac15, #e5b7b309);
+  font-size: 10px;
+  color: #f8ddb7;
+}
+.glass-theme .press-television { align-items: center; }
+.glass-theme .press-television .press-copy h3 { margin: 6px 0 0; }
+.glass-theme .press-media-name { font-size: 8px; letter-spacing: .4px; color: #dabb98; line-height: 1.7; }
+.glass-theme .press-studio .photo-open { aspect-ratio: 4 / 3; height: auto; }
+.glass-theme .press-studio img { width: 100%; height: 100%; object-fit: cover; }
+.glass-theme .journey-track { border-radius: 17px; border: 1px solid #f4d9bd1c; }
+.glass-theme .journey-arrows button { border-color: #e0b49e30; background: linear-gradient(130deg, #e5c4a416, #e5c4a405); }
+.glass-theme .journey-controls { margin-top: 12px; }
+.glass-theme .journey-note { color: #b998a6; }
+.glass-theme .letter-body { padding: 7px 0; }
+.glass-theme .belief-lines { border-top: 1px solid #e2bfa020; padding-top: 23px; }
+
+/* Short content becomes small bento tiles; long copy keeps a comfortable width. */
+.glass-theme :is(.path-grid, .report-grid, .resource-grid, .svip-benefits, .responsibility-grid, .organization, .activity-grid, .standards, .experts) { gap: 12px; }
+.glass-theme :is(.path-grid, .report-grid, .resource-grid, .svip-benefits, .responsibility-grid, .organization, .activity-grid, .standards, .experts) > article,
+.glass-theme .full-teacher,
+.glass-theme .extra-teachers article,
+.glass-theme .feedback-columns blockquote,
+.glass-theme .offer-card {
+  min-width: 0;
+  padding: 19px 17px;
+  border: 1px solid #f1ccb018;
+  border-radius: 19px;
+  background: var(--glass-inner);
+  box-shadow: inset 0 1px 0 #ffe2c705;
+}
+.glass-theme :is(.path-grid, .report-grid, .resource-grid, .responsibility-grid) h3 { font-size: 19px; line-height: 1.55; }
+.glass-theme :is(.path-grid, .report-grid, .resource-grid, .responsibility-grid) p { font-size: 11px; line-height: 1.95; }
+.glass-theme :is(.svip-benefits, .responsibility-grid, .organization) { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.glass-theme :is(.svip-benefits, .responsibility-grid, .organization) h3 { font-size: 15px; line-height: 1.7; }
+.glass-theme :is(.svip-benefits, .responsibility-grid, .organization) p { font-size: 10px; line-height: 1.95; }
+.glass-theme :is(.svip-benefits, .responsibility-grid, .organization) > article { padding: 17px 13px; }
+.glass-theme .organization { margin-top: 20px; }
+.glass-theme .study-scale {
+  padding: 22px 18px;
+  border: 1px solid #e7c08b2b;
+  border-radius: 21px;
+  background: linear-gradient(125deg, #b0633f31, #bf527c29 50%, #b07d6815);
+}
+.glass-theme .study-scale > * { min-width: 0; }
+.glass-theme .study-scale strong { font-size: clamp(26px, 6.8vw, 42px); color: #ffe1af; }
+.glass-theme .results-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 12px; padding: 0; border: 0; }
+.glass-theme .results-grid > * { min-width: 0; padding: 17px 10px; border: 1px solid #f1ccb01d; border-radius: 18px; background: var(--glass-inner); }
+.glass-theme .results-grid strong { font-size: 30px; color: #f6d8ab; }
+.glass-theme .results-grid p { font-size: 10px; line-height: 1.8; }
+.glass-theme .offer-card { overflow: hidden; padding: 0; }
+.glass-theme .offer-initial { border: 0; border-bottom: 1px solid #edc8af1c; background: linear-gradient(125deg, #edcda512, #8d3b581c); }
+.glass-theme .offer-content { padding: 20px 18px; }
+.glass-theme .university-list span { border-radius: 10px; border: 1px solid #e9c5af16; background: #f5d1c609; }
+.glass-theme .project-feature { margin-top: 18px; padding: 23px 18px; border: 1px solid #ecc8ab1b; border-radius: 22px; background: var(--glass-inner); }
+.glass-theme .project-photos img { border-radius: 15px; }
+.glass-theme .project-feature + .project-feature { border-top: 1px solid #ecc8ab1b; }
+.glass-theme .program-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); padding: 19px 0 0; gap: 8px; }
+.glass-theme .program-stats > * { padding: 16px 10px; border: 1px solid #f1ccb01a; border-radius: 17px; background: var(--glass-inner); }
+.glass-theme .program-stats b { font-size: clamp(19px, 5.6vw, 26px); letter-spacing: -.8px; }
+.glass-theme .page > .svip-hero { background: linear-gradient(125deg, #bd7b413e, #8e365c70 50%, #4620369c) !important; }
+.glass-theme .price { padding: 22px; border: 1px solid #edcaa83b; border-radius: 21px; background: #f3ca8d0a; }
+.glass-theme .price strong { color: #ffe1ad; }
+.glass-theme .svip { border: 1px solid #edc8a91e; border-radius: 22px; background: linear-gradient(120deg, #f5d4a414, #eeb5d608); }
+.glass-theme .full-teachers { gap: 14px; }
+.glass-theme .full-teacher .teacher-id { border-bottom-color: #e3bea925; }
+.glass-theme .full-teacher h4 { font-size: 12px; line-height: 1.8; }
+.glass-theme .full-teacher p, .glass-theme .full-teacher dl { font-size: 11px; line-height: 1.95; }
+.glass-theme .teacher-search { border: 1px solid #e8c8b336; border-radius: 14px; padding: 12px 15px; background: #f4dac10a; }
+.glass-theme .feedback-columns blockquote { margin: 0; padding: 22px 19px; }
+.glass-theme .feedback-columns blockquote p { color: #f7e4dc; }
+.glass-theme :is(.filter-row button, .tabs button) { border-radius: 12px; }
+.glass-theme .filter-row button { border-color: #e8c4ac29; background: #eed1ba08; }
+.glass-theme .filter-row button.active { background: linear-gradient(120deg, #ae645d42, #8a3e6542); border-color: #edc7a94d; }
+.glass-theme .film-placeholder { border-radius: 20px; border: 1px solid #f0d7bd1e; overflow: hidden; }
+.glass-theme .site-footer { max-width: 1412px; margin: 0 14px 14px; padding: 28px 22px 20px; border: 1px solid var(--glass-edge); border-radius: 27px; background: linear-gradient(125deg, #5b22326b, #29101c80); }
+.glass-theme .footer-bottom { border-color: #dbb9a11f; }
+
+/* The opening keeps its photo wall and large numbers, now in three glass tiles. */
+.glass-theme .welcome-metrics { padding: 0; border: 0; gap: 8px; }
+.glass-theme .welcome-metrics .metric { border: 1px solid #efd3bb21; border-radius: 17px; padding: 17px 4px 14px; background: linear-gradient(130deg, #f8d8b511, #eeb8cf08); box-shadow: inset 0 1px 0 #fff4db08; -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px); }
+.glass-theme .welcome-metrics .metric + .metric::before { display: none; }
+.glass-theme .welcome-metrics .metric-value { font-size: 41px; }
+.glass-theme .welcome-metrics .metric:first-child .metric-value { font-size: 32px; }
+.glass-theme .welcome-metrics .metric-unit { font-size: 10px; }
+.glass-theme .page .welcome-metrics .metric p { color: #dabac1; font-size: 8px; letter-spacing: 0; }
+.glass-theme .welcome-enter { border-radius: 17px; border: 1px solid #fff3dc8c; background: linear-gradient(115deg, #f7e6cc, #e6c7ad); box-shadow: 0 10px 24px #16040d3d, inset 0 1px 0 #fff5; }
+.glass-theme .photo-dialog { background: #1d0713f2; -webkit-backdrop-filter: blur(18px); backdrop-filter: blur(18px); }
+.glass-theme .photo-close { border-radius: 13px; background: linear-gradient(120deg, #8a425666, #5c263d66); }
+
+@media (max-width: 359px) {
+  .glass-theme .site-header { padding-left: 17px; padding-right: 17px; }
+  .glass-theme .page:not(.welcome-screen) { padding-left: 10px; padding-right: 10px; gap: 11px; }
+  .glass-theme .main-nav { margin: 0 10px; }
+  .glass-theme .page > :is(.section, .page-intro, .svip-hero) { padding: 23px 16px !important; border-radius: 23px; }
+  .glass-theme .page-intro h1 { font-size: 30px; }
+  .glass-theme #page-about .personal-awards h2 { font-size: 21px; }
+  .glass-theme .press-feature { padding: 12px; gap: 11px; grid-template-columns: 78px minmax(0, 1fr); }
+  .glass-theme .press-copy h3 { font-size: 12px; line-height: 1.75; }
+  .glass-theme .page .press-quote { font-size: 10px; }
+  .glass-theme .press-read { font-size: 9px; padding: 7px; gap: 5px; }
+  .glass-theme :is(.svip-benefits, .responsibility-grid, .organization) { gap: 9px; }
+  .glass-theme :is(.svip-benefits, .responsibility-grid, .organization) > article { padding: 14px 10px; }
+  .glass-theme .welcome-metrics { gap: 6px; }
+  .glass-theme .welcome-metrics .metric-value { font-size: 34px; }
+  .glass-theme .welcome-metrics .metric:first-child .metric-value { font-size: 26px; }
+  .glass-theme .welcome-metrics .metric-unit { font-size: 9px; }
+  .glass-theme .page .welcome-metrics .metric p { font-size: 7px; }
+}
+@media (min-width: 700px) {
+  .glass-theme .page:not(.welcome-screen) { padding: 18px 22px 32px; gap: 18px; }
+  .glass-theme .page > :is(.section, .page-intro, .svip-hero) { padding: 30px !important; border-radius: 30px; }
+  .glass-theme .page-intro h1 { font-size: 43px; }
+  .glass-theme .main-nav { margin-left: 22px; margin-right: 22px; border-radius: 21px; }
+  .glass-theme .main-nav a { min-height: 40px; }
+  .glass-theme .page .press-quote { font-size: 12px; }
+  .glass-theme .press-copy h3 { font-size: 19px; }
+  .glass-theme .press-feature { padding: 22px; gap: 22px; grid-template-columns: minmax(0, .6fr) minmax(0, 1.4fr); }
+  .glass-theme .press-media-name { font-size: 10px; }
+  .glass-theme .press-read { font-size: 11px; max-width: 280px; }
+  .glass-theme .path-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .glass-theme .path-grid > article:first-child { grid-column: span 2; background: linear-gradient(115deg, #bd7c4d1e, #e8bbd50a); }
+  .glass-theme .resource-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .glass-theme .resource-grid > article:first-child { grid-column: span 2; background: linear-gradient(115deg, #b7704626, #b274bd09); }
+  .glass-theme .results-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .glass-theme .results-grid strong { font-size: 36px; }
+  .glass-theme :is(.svip-benefits, .responsibility-grid, .organization) h3 { font-size: 18px; }
+  .glass-theme :is(.svip-benefits, .responsibility-grid, .organization) p { font-size: 12px; }
+  .glass-theme :is(.svip-benefits, .responsibility-grid, .organization) > article { padding: 23px 20px; }
+  .glass-theme .full-teacher { padding: 24px; }
+  .glass-theme .welcome-metrics .metric-value { font-size: 54px; }
+  .glass-theme .welcome-metrics .metric:first-child .metric-value { font-size: 45px; }
+  .glass-theme .welcome-metrics .metric-unit { font-size: 13px; }
+  .glass-theme .page .welcome-metrics .metric p { font-size: 10px; }
+}
+@media (min-width: 1050px) {
+  .glass-theme .page:not(.welcome-screen) { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+  .glass-theme .page:not(.welcome-screen) > * { grid-column: 1 / -1; }
+  .glass-theme #page-about > :is(#campus-visits, #event-visits) { grid-column: span 6; }
+  .glass-theme #page-about > #media { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+  .glass-theme #media > .section-heading { grid-column: 1 / -1; margin-bottom: 6px; }
+  .glass-theme #media > .press-feature { margin-top: 0; }
+  .glass-theme #page-team > #company { grid-column: span 7; }
+  .glass-theme #page-team > #service-team { grid-column: span 5; }
+  .glass-theme .resource-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .glass-theme :is(.svip-benefits, .responsibility-grid) { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .glass-theme .full-teachers { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; gap: 18px; }
+  .glass-theme .site-footer { width: calc(100% - 44px); max-width: 1396px; margin-left: auto; margin-right: auto; }
+}
+@media (min-width: 1484px) {
+  .glass-theme .main-nav { max-width: 1396px; margin-left: auto; margin-right: auto; }
+}
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .glass-theme .page > :is(.section, .page-intro, .svip-hero), .glass-theme .main-nav { background: linear-gradient(130deg, #571e30, #35111f) !important; }
+}
+@media (prefers-reduced-transparency: reduce) {
+  .glass-theme .page > :is(.section, .page-intro, .svip-hero), .glass-theme .main-nav { background: #411525 !important; -webkit-backdrop-filter: none; backdrop-filter: none; }
+}

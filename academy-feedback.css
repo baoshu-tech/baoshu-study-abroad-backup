@@ -1,0 +1,137 @@
+#page-stories {
+  --voice-ink:#f2edeb;
+  --voice-accent:#f59863;
+  min-height:calc(100svh - 76px);
+  padding-block:52px 55px;
+  color:var(--voice-ink);
+  font:15px/1.85 -apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',Arial,sans-serif;
+  background:
+    radial-gradient(ellipse 510px 440px at calc(50% - 480px) 485px,#73301680,transparent 90%),
+    radial-gradient(ellipse at 95% 0,#30201895,transparent 53%),
+    #111113 !important;
+}
+#page-stories .parent-voices {width:min(1000px,calc(100% - 56px));margin:auto}
+#page-stories .voices-heading {padding:12px 0 28px}
+#page-stories .voice-eyebrow {font-size:10px;letter-spacing:2px;color:#b1876e}
+#page-stories .voices-heading h2 {
+  margin:13px 0 0;color:var(--voice-ink);font-size:clamp(18px,2.1vw,30px);
+  line-height:1.6;font-weight:650;letter-spacing:0;
+}
+#page-stories .voices-heading h2 br {display:none}
+#page-stories .voices-heading h2 em {font-style:normal;color:var(--voice-accent)}
+#page-stories .voices-stage {
+  display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);
+  gap:44px;align-items:stretch;min-height:380px;
+}
+#page-stories .voice-copy {position:relative;min-width:0;padding:31px 14px 15px 18px}
+#page-stories .voice-quote-mark {
+  position:absolute;left:0;top:-19px;line-height:1;font:135px/1 Arial,sans-serif;
+  color:#f276382b;pointer-events:none;
+}
+#page-stories .voice-story {position:relative}
+#page-stories .voice-topic {font-size:11px;letter-spacing:2px;color:#d79973}
+#page-stories .voice-story blockquote {
+  margin:18px 0 15px;padding:0;border:0;background:none;color:#f4e7df;
+  font-size:27px;font-weight:550;line-height:1.8;letter-spacing:.5px;white-space:pre-line;
+}
+.voice-accessible {
+  position:absolute;width:1px;height:1px;padding:0;margin:-1px;
+  overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0;
+}
+.voice-visual {display:block}
+.voice-char {position:relative;opacity:0}
+.voice-char.typed {opacity:1}
+.voice-char.typing-current::after {
+  content:"";position:absolute;right:-2px;top:0;height:1em;border-right:2px solid #ff9e64;
+  animation:voice-caret .7s steps(1) infinite;
+}
+@keyframes voice-caret {50%{opacity:0}}
+#page-stories .voice-evidence {
+  width:min(100%,300px);justify-self:center;align-self:start;min-width:0;
+  padding:5px;border:1px solid #ffffff10;border-radius:16px;
+  background:radial-gradient(ellipse at 85% 10%,#b34e2126,transparent 75%),#ffffff03;
+}
+#page-stories .voice-photo {
+  display:block;width:100%;padding:0;border:0;border-radius:0;
+  background:none;touch-action:pan-y;
+}
+#page-stories .voice-photo img {
+  display:block;width:100%;max-width:none;height:auto;border-radius:0;object-fit:contain;user-select:none;
+}
+#page-stories .voice-toolbar {
+  display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;
+  gap:5px;margin-top:14px;padding:3px 5px 5px;color:#8d7c71;font-size:10px;
+}
+#page-stories .voice-counter {color:#f59a67;font-size:15px;font-weight:650}
+#page-stories .voice-toolbar small {margin-left:15px;font-size:9px;color:#a38e7e}
+#page-stories .voice-toolbar>div {display:flex;gap:7px}
+#page-stories .voice-toolbar button {
+  display:grid;place-items:center;width:35px;height:35px;padding:0;
+  border:1px solid #f5986330;border-radius:50%;background:#ffffff03;color:#efa271;font-size:17px;
+}
+#page-stories .voice-toolbar button:hover {background:#d76026;color:#fff}
+#page-stories .voice-thumbs {
+  display:flex;gap:10px;overflow-x:auto;touch-action:pan-x;
+  margin-top:25px;padding:3px 2px 12px;scrollbar-width:thin;scrollbar-color:#804423 transparent;
+}
+#page-stories .voice-thumbs button {
+  flex:1;position:relative;min-width:70px;height:64px;padding:5px;border:1px solid #ffffff16;
+  border-radius:13px;background:#272123;opacity:.52;transition:opacity .25s,border-color .25s;
+}
+#page-stories .voice-thumbs img {display:block;width:100%;height:100%;object-fit:contain;border-radius:7px}
+#page-stories .voice-thumbs button span {
+  position:absolute;right:3px;bottom:2px;padding:1px 5px;border-radius:6px;
+  background:#282022df;color:#fff0e4;font-size:9px;
+}
+#page-stories .voice-thumbs button[aria-pressed="true"] {
+  opacity:1;border-color:#fb8e50;box-shadow:0 0 0 2px #ed772326;
+}
+#page-stories .voice-thumbs button:hover {opacity:1}
+#page-stories button:focus-visible {outline:2px solid #ffad77;outline-offset:2px}
+@media(hover:hover) and (pointer:fine) {
+  #page-stories .voice-photo {cursor:grab}
+  #page-stories .voice-photo.is-dragging {cursor:grabbing}
+}
+
+@media(max-width:1000px) {
+  #page-stories .voices-stage {gap:22px}
+  #page-stories .voice-story blockquote {font-size:24px}
+  #page-stories .voice-toolbar small {display:block;margin-left:0}
+  #page-stories .voice-thumbs button {flex:0 0 82px}
+}
+@media(max-width:760px) {
+  #page-stories {
+    min-height:calc(100svh - 125px);
+    padding-block:23px 52px;
+    font-size:14px;
+    background:
+      radial-gradient(ellipse 310px 340px at -40px 420px,#7731168c,transparent 90%),
+      radial-gradient(ellipse at 95% 0,#30201895,transparent 53%),
+      #111113 !important;
+  }
+  #page-stories .parent-voices {width:calc(100% - 40px)}
+  #page-stories .voices-heading {padding:5px 0 20px}
+  #page-stories .voice-eyebrow {font-size:8px;letter-spacing:1px}
+  #page-stories .voices-heading h2 {font-size:clamp(19px,5.9vw,23px);line-height:1.65;margin-top:12px}
+  #page-stories .voices-heading h2 br {display:initial}
+  #page-stories .voices-stage {grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:center;min-height:0}
+  #page-stories .voice-copy {padding:16px 0 0}
+  #page-stories .voice-quote-mark {font-size:76px;top:-8px}
+  #page-stories .voice-topic {letter-spacing:.5px}
+  #page-stories .voice-story blockquote {font-size:16px;line-height:1.85;letter-spacing:0;margin:12px 0;overflow-wrap:anywhere}
+  #page-stories .voice-evidence {width:100%;align-self:center;padding:4px}
+  #page-stories .voice-toolbar {display:grid;grid-template-columns:minmax(0,1fr) auto;margin-top:10px;padding:2px}
+  #page-stories .voice-toolbar small {font-size:8px}
+  #page-stories .voice-toolbar>div {margin-left:auto}
+  #page-stories .voice-toolbar button {width:30px;height:30px}
+  #page-stories .voice-thumbs {margin-top:15px;gap:8px}
+  #page-stories .voice-thumbs button {flex:0 0 66px;height:52px;min-width:0}
+}
+@media(min-width:390px) and (max-width:760px) {
+  #page-stories .voice-toolbar small {white-space:nowrap}
+}
+@media(prefers-reduced-motion:reduce) {
+  .voice-char {opacity:1}
+  .voice-char.typing-current::after {animation:none;border:0}
+  #page-stories .voice-thumbs button {transition:none}
+}

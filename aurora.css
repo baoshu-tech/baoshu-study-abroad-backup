@@ -1,0 +1,209 @@
+/* Warm paper, ink typography, and broad pools of cool and warm light. */
+:root{--flow-bg:#f3f0eb;--flow-text:#25242b;--flow-muted:#625b63;--flow-gold:#883b4c;--line:#d9d2d3;--ink:#25242b;--muted:#625b63;--paper:#f3f0eb;--soft:#eae8e7;--brand-wine:#812d43}
+body.glass-theme,body.glass-theme.is-welcome{background:#f3f0eb;color:#25242b}
+.glass-theme *{font-family:var(--font-hei)!important}
+.glass-theme .site-header{background:#f3f0eb;color:#29232b}
+.glass-theme .brand{color:#512334;font-weight:650}
+.glass-theme .brand-mark{background:#6e263c;color:#faf4eb;border-radius:8px}
+.glass-theme .main-nav{background:#f4f1eceb;border:0;box-shadow:0 4px 20px #312a3510;color:#5c4b55}
+.glass-theme .main-nav a{color:#6e626a}
+.glass-theme .main-nav a[aria-current]{color:#70243a}
+.glass-theme .main-nav a[aria-current]::after{background:#8b3448}
+.glass-theme .page:not(.welcome-screen){color:#25242b}
+.glass-theme .page:not(.welcome-screen) :is(h1,h2,h3,h4){color:#28252b}
+.glass-theme .page:not(.welcome-screen) :is(p,dd,li,dt){color:#625b63}
+.glass-theme .page>.section:nth-of-type(even){background:transparent!important}
+.glass-theme .page>.page-intro{background:radial-gradient(ellipse at 14% 85%,#9ee1d959,transparent 57%),radial-gradient(ellipse at 87% 10%,#b9d5f38c,transparent 64%),#f3f0eb!important}
+.glass-theme .page-intro h1{font-weight:600;letter-spacing:-1.2px}
+.glass-theme .section-heading h2{font-size:27px;line-height:1.6;letter-spacing:-.7px;font-weight:600}
+.glass-theme .page .subheading{color:#6f2c42}
+.glass-theme :is(.body-note,.source-note){display:none}
+
+/* The opening retains the photography and clear cream wordmark. */
+.glass-theme .welcome-screen{background:#1b1b25}
+.glass-theme .welcome-wash{background:radial-gradient(ellipse at 8% 78%,#6a99c336,transparent 50%),radial-gradient(ellipse at 93% 77%,#c3745940,transparent 43%),linear-gradient(180deg,#1b1b2500 0%,#1b1b2522 25%,#1b1b2588 40%,#1b1b25ef 57%,#1b1b25 68%)}
+.glass-theme .page .welcome-subtitle{color:#f0ddd8}
+.glass-theme .welcome-metrics .metric-value{color:#f2e8dc}
+.glass-theme .welcome-metrics .metric-unit{color:#cebcbb}
+.glass-theme .page .welcome-metrics .metric p{color:#c4bac4}
+.glass-theme .welcome-enter{background:#eee5da;color:#482338;box-shadow:0 8px 30px #06071026}
+.glass-theme .welcome-enter:hover{background:#fff7ed}
+
+/* About: photographic evidence sits directly on the softly lit paper. */
+.glass-theme #page-about .accounts-intro{background:radial-gradient(ellipse at 14% 57%,#82dfcf99,transparent 49%),radial-gradient(ellipse at 87% 25%,#b8d9f49c,transparent 55%),#f3f0eb!important}
+.glass-theme #page-about .accounts-subtitle{color:#453b45;font-weight:550}
+.glass-theme .accounts-mist{background:linear-gradient(90deg,#e5f0e9b0,transparent 24%,transparent 76%,#edf0ebb0),linear-gradient(180deg,transparent 55%,#f3f0ebef)}
+.glass-theme .account-tile{opacity:.84}
+.glass-theme .account-device figcaption{color:#69515c}
+.glass-theme #page-about .personal-awards{background:radial-gradient(ellipse at 90% 25%,#edb1a680,transparent 52%),radial-gradient(ellipse at 7% 69%,#c2dbed66,transparent 58%),#f3f0eb!important}
+.glass-theme #page-about .personal-press{background:radial-gradient(ellipse at 8% 25%,#b5e5de66,transparent 60%),#f3f0eb!important}
+.glass-theme .press-copy h3{color:#2a242c}
+.glass-theme .page .press-quote{color:#625660}
+.glass-theme .press-read{color:#792c42;border-bottom-color:#8c4b5a5c}
+.glass-theme .press-read:hover{color:#381a2a}
+.glass-theme .press-media-name{color:#8a4556}
+.glass-theme .journey-track{box-shadow:0 12px 30px #3b304018}
+.glass-theme .page:not(.welcome-screen) .journey-slide :is(h3,p){color:#fff5e9}
+.glass-theme .journey-slide figcaption{background:linear-gradient(transparent,#201724d9)}
+.glass-theme .journey-position,.glass-theme .journey-arrows button{color:#794455}
+.glass-theme .journey-arrows button:hover{color:#3e2130}
+.glass-theme .page .letter-body p{color:#5d515c}
+.glass-theme .letter-sign{color:#792b41}
+
+/* Study services begins with a dark results panel, followed by light editorial sections. */
+.glass-theme #page-study>.study-page-intro{padding-top:34px!important;padding-bottom:30px!important;background:radial-gradient(ellipse at 11% 95%,#a6e0da66,transparent 62%),radial-gradient(ellipse at 89% 5%,#ecc6ba6b,transparent 60%)!important}
+.glass-theme .study-page-intro h1{font-size:37px;line-height:1.35;letter-spacing:-1px;font-weight:600;color:#302530}
+.glass-theme #page-study>.admission-stage{width:90%;margin:0 5%!important;border-radius:22px!important;padding-top:0!important;padding-bottom:40px!important;background:#241b25!important;box-shadow:0 18px 45px #4031421c!important}
+.admission-stage::after{background:radial-gradient(ellipse at 0 100%,#9bc7ec24,transparent 60%),radial-gradient(ellipse at 100% 5%,#db827826,transparent 60%),linear-gradient(#261a2522,#19161eaf 25%,#1e1623b3 80%,#271b29)}
+.admission-backdrop{opacity:.21}
+.glass-theme #page-study .admission-content>h2{color:#fff3e6;background:linear-gradient(105deg,#632039,#9d3446 52%,#61243c);font-size:23px;letter-spacing:0;padding-top:24px;padding-bottom:24px;margin-bottom:28px}
+.glass-theme #page-study .admission-rate>p{color:#dfc9c6;font-size:11px;font-weight:450}
+.glass-theme #page-study .admission-rate>strong{color:#fff6ed;font-size:clamp(34px,10.6vw,47px);font-weight:600;letter-spacing:-1.5px}
+.rate-light{background:linear-gradient(90deg,transparent,#d36c81 30%,#f9e4db 50%,#d36c81 70%,transparent);box-shadow:0 1px 11px #ef799477}
+.rate-light::after{background:radial-gradient(ellipse,#f19bb955,transparent 74%)}
+.glass-theme #page-study>.service-team-photo{padding-top:55px!important;padding-bottom:40px!important;background:radial-gradient(ellipse at 7% 80%,#abcfe95c,transparent 65%)!important}
+.glass-theme .service-team-photo figure{border-radius:13px;box-shadow:0 12px 32px #382d3920}
+.glass-theme .service-team-photo h2{font-size:24px;line-height:1.65;font-weight:550;letter-spacing:-.5px}
+.glass-theme #page-study>.growth-system{padding-top:35px!important;padding-bottom:65px!important;background:radial-gradient(ellipse at 72% 71%,#91dece73,transparent 60%),radial-gradient(ellipse at 0 12%,#c3ddf277,transparent 65%),#f3f0eb!important}
+.glass-theme #page-study .growth-system>h2{font-size:28px;color:#302730}
+.glass-theme #page-study .growth-system>h2 span{color:#832f43}
+.growth-lines path{stroke:#a17883;opacity:.55}
+.ability-orb{border-color:#e8c8be;background:radial-gradient(circle at 27% 18%,#c56558,#892e45 57%,#59223d);box-shadow:inset 0 2px 6px #ffeadc75,0 12px 26px #6f3e4e26}
+.ability-orb::after{background:radial-gradient(ellipse,#9a5c7359,transparent 72%)}
+.glass-theme #page-study .growth-ability h3{color:#6e2d43;font-size:17px;font-weight:650}
+.glass-theme #page-study .growth-ability p{color:#5f5761;font-size:12px;line-height:1.95}
+
+/* Mentor cards use a little depth and colour, with the full name as the heading. */
+.glass-theme #page-study>.service-mentor-section{background:radial-gradient(ellipse at 0 32%,#b8daf580,transparent 62%),radial-gradient(ellipse at 100% 77%,#edb8a65e,transparent 61%)!important}
+.glass-theme .service-mentor-lead{color:#6b5a65}
+.glass-theme .service-mentors{gap:16px}
+.glass-theme .service-mentor{background:linear-gradient(135deg,#fffdfae8,#edf3f3dc);border:1px solid #fffdf8;border-radius:17px;box-shadow:0 10px 28px #45516012;color:#302b32}
+.glass-theme .service-mentor:nth-child(2n){background:linear-gradient(135deg,#fdf9f1e8,#f4e9e5d4)}
+.glass-theme .service-mentor:nth-child(3n){background:linear-gradient(135deg,#fffdf9e8,#e9f3ead9)}
+.glass-theme .service-mentor[open]{background:radial-gradient(ellipse at 95% 0,#e9b09d40,transparent 60%),linear-gradient(135deg,#fffdfaf5,#edf4f1ed);border-color:#e5c5c0}
+.glass-theme #page-study .service-mentor summary h3{color:#372733;font-size:22px}
+.glass-theme #page-study .service-mentor summary p{color:#785365;font-size:12px}
+.glass-theme .mentor-toggle-mark{color:#976273}
+.glass-theme .service-mentor-body{border-top-color:#d4c2c650}
+.glass-theme #page-study .service-mentor-body>p{color:#5f5561;font-size:13px;line-height:2}
+.glass-theme #page-study .service-mentor-body dt{color:#8e6979}
+.glass-theme #page-study .service-mentor-body dd{color:#5f5662}
+.glass-theme .teacher-search{border-bottom-color:#9e7d8a6b}
+.glass-theme .teacher-search input{color:#463240}
+.glass-theme .teacher-search input::placeholder{color:#8b7c87}
+.glass-theme #service-mentor-toggle{color:#7d3046}
+.glass-theme .result-count{color:#8c7c88}
+.glass-theme .empty{color:#766273}
+
+/* Each report is a real left/right composition, including on a phone. */
+.glass-theme #page-study>.service-reports{background:radial-gradient(ellipse at 0 12%,#b2e5da73,transparent 49%),radial-gradient(ellipse at 100% 67%,#c1d9f15c,transparent 57%)!important}
+.report-compact{position:relative;isolation:isolate;display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.35fr);gap:16px;align-items:center;padding:25px 17px;margin-bottom:28px;border:0;border-radius:19px;background:radial-gradient(ellipse at 78% 19%,#abd9f390,transparent 72%),radial-gradient(ellipse at 8% 98%,#9ce3d58c,transparent 70%),#f5f3ed;box-shadow:none}
+.report-compact:nth-of-type(2){background:radial-gradient(ellipse at 8% 0,#eaa18f8c,transparent 70%),radial-gradient(ellipse at 97% 95%,#b7d5ed8c,transparent 70%),#f3eee9}
+.report-compact:nth-of-type(3){background:radial-gradient(ellipse at 80% 0,#9cdbcfa6,transparent 72%),radial-gradient(ellipse at 5% 95%,#d9c1c499,transparent 76%),#f1f0e9}
+.report-compact:last-child{margin-bottom:0}
+.report-compact>header{min-width:0;margin:0!important;align-self:center}
+.glass-theme #page-study .report-volume h3{font-size:16px;line-height:1.65;letter-spacing:-.25px;color:#3e2b3b;font-weight:650;margin:0 0 13px;word-break:normal;overflow-wrap:anywhere}
+.glass-theme #page-study .report-volume p{font-size:11px;line-height:1.9;letter-spacing:0;color:#635764;max-width:260px;margin:0}
+.report-montage{min-width:0;max-width:none;gap:6px;margin:0;grid-template-columns:2.05fr 1fr 1fr}
+.report-page{border-radius:4px;box-shadow:0 4px 13px #3b364322}
+.report-primary{border-radius:6px}
+
+.report-page .photo-open:focus-visible{outline:2px solid #8a2f47;outline-offset:-2px}
+
+/* A calm results statement creates a clear transition into the case archive. */
+.glass-theme #page-study>.service-offers{background:radial-gradient(ellipse at 85% 10%,#d0e1ef73,transparent 56%)!important}
+.glass-theme .offer-announcement{padding:28px 21px 31px;margin-bottom:35px;border-radius:20px;background:radial-gradient(ellipse at 5% 93%,#73d8c6a6,transparent 67%),radial-gradient(ellipse at 94% 0,#e9a18d99,transparent 66%),#e8e9e9}
+.glass-theme .offer-announcement::after{display:none}
+.glass-theme #page-study .offer-announcement h2{color:#3e2c39;font-size:23px;line-height:1.95;letter-spacing:-.5px;font-weight:500}
+.glass-theme .offer-announcement strong{color:#842b43;font-weight:700}
+.glass-theme #page-study .service-offers>.section-heading h3{color:#3b303b}
+.glass-theme .tabs button,.glass-theme .filter-row button{color:#7c6b78}
+.glass-theme .tabs [aria-selected=true],.glass-theme .filter-row button.active{color:#742b44}
+.glass-theme .tabs [aria-selected=true]::after{background:linear-gradient(90deg,transparent,#9d556a,transparent)}
+.glass-theme .filter-row button.active{box-shadow:inset 0 -1px #a67384}
+.glass-theme .service-case-proof,.glass-theme .service-proof-grid figure{background:#e6e4df;box-shadow:0 7px 20px #473e4b10}
+.glass-theme .offer-content>small{color:#976173}
+.glass-theme #page-study .offer-content h3{color:#3c303b}
+.glass-theme #page-study .offer-program,.glass-theme #page-study .offer-detail{color:#796a77}
+.glass-theme .service-proof-more>summary{color:#74384d}
+.glass-theme .service-feedback-track{scrollbar-color:#b3a0ab transparent}
+.glass-theme #page-study .service-feedback blockquote p{color:#675563}
+
+/* Carry the same type and palette through the other existing pages. */
+.glass-theme #page-pathways>.projects{background:radial-gradient(ellipse at 4% 19%,#b5dfdb99,transparent 43%),radial-gradient(ellipse at 97% 72%,#edb9a76b,transparent 48%)!important}
+.glass-theme .project-text h3{color:#502d40}
+.glass-theme .program-stats b{color:#84334b}
+.glass-theme .program-stats span{color:#8b7685}
+.glass-theme .project-photos img,.glass-theme .activity-grid img{box-shadow:0 10px 26px #4136471a}
+.glass-theme .standards article>span,.glass-theme .svip-benefits article>span,.glass-theme .responsibility-grid article>span{color:#9b6073}
+.glass-theme #page-svip>.svip-hero{background:radial-gradient(ellipse at 6% 86%,#83d9caa1,transparent 68%),radial-gradient(ellipse at 95% 5%,#e7b7a380,transparent 70%),#eeeae6!important}
+.glass-theme #page-svip .svip-hero :is(h2,p){color:#4b3042}
+.glass-theme .price strong{color:#7f2a43}
+.glass-theme .price>span{color:#975c72}
+.glass-theme .price p{color:#7f697a!important}
+.glass-theme .svip{background:radial-gradient(ellipse at 8% 70%,#c4dff180,transparent 70%)}
+.glass-theme #page-stories #feedback{background:radial-gradient(ellipse at 7% 12%,#b4dfda99,transparent 50%),radial-gradient(ellipse at 96% 74%,#efb8a680,transparent 50%)!important}
+.glass-theme #page-stories .feedback-columns blockquote p{color:#51404e}
+.glass-theme .quote-mark{color:#ab6c78}
+.glass-theme .feedback-columns blockquote footer{color:#967788}
+.glass-theme #page-team #company{background:radial-gradient(ellipse at 95% 40%,#c5daefaa,transparent 65%)!important}
+.glass-theme #page-team #teachers{background:radial-gradient(ellipse at 8% 0,#b2ded5a6,transparent 50%),radial-gradient(ellipse at 98% 77%,#eeb6a266,transparent 58%)!important}
+.glass-theme .five{color:#88314a}
+.glass-theme .teacher-id>span{color:#a77987}
+.glass-theme .page:not(.welcome-screen) .full-teacher h4{color:#865367}
+.glass-theme .full-teacher{background-image:linear-gradient(90deg,#a88b9a4d,transparent)}
+.glass-theme .full-teacher dt{color:#9b758a}
+.glass-theme .page:not(.welcome-screen) .full-teacher dd{color:#6d5869}
+
+@media(max-width:359px){
+ .report-compact{grid-template-columns:minmax(0,.83fr) minmax(0,1.28fr);gap:12px;padding:20px 13px}
+ .glass-theme #page-study .report-volume h3{font-size:14px;line-height:1.6;margin-bottom:10px}
+ .glass-theme #page-study .report-volume p{font-size:10px;line-height:1.85}
+ .report-montage{gap:5px}
+ .glass-theme #page-study .offer-announcement h2{font-size:21px}
+ .glass-theme .study-page-intro h1{font-size:33px}
+ .glass-theme #page-study .admission-content>h2{font-size:20px}
+}
+@media(min-width:700px){
+ .glass-theme .section-heading h2{font-size:33px}
+ .glass-theme .study-page-intro h1{font-size:49px}
+ .glass-theme #page-study>.study-page-intro{padding-top:55px!important;padding-bottom:42px!important}
+ .glass-theme #page-study>.admission-stage{width:88%;max-width:1120px;margin:0 auto!important;padding-left:45px!important;padding-right:45px!important;border-radius:28px!important;padding-bottom:55px!important}
+ .glass-theme #page-study .admission-content>h2{font-size:34px}
+ .glass-theme #page-study .admission-rate>strong{font-size:63px}
+ .glass-theme #page-study .admission-rate>p{font-size:14px}
+ .glass-theme .service-team-photo h2{font-size:33px;line-height:1.6}
+ .glass-theme #page-study .growth-system>h2{font-size:38px}
+ .glass-theme #page-study .growth-ability h3{font-size:21px}
+ .glass-theme #page-study .growth-ability p{font-size:13px}
+ .glass-theme #page-study .service-mentor summary p{font-size:13px}
+ .glass-theme #page-study .service-mentor-body>p{font-size:14px}
+ .report-compact{grid-template-columns:minmax(0,.8fr) minmax(0,1.4fr);gap:45px;padding:40px 35px;margin-bottom:35px;border-radius:25px}
+ .glass-theme #page-study .report-volume h3{font-size:27px;line-height:1.65;margin-bottom:18px}
+ .glass-theme #page-study .report-volume p{font-size:14px;line-height:2}
+ .report-montage{gap:13px;max-width:530px;justify-self:end}
+ .report-page{border-radius:7px}.report-primary{border-radius:10px}
+
+ .glass-theme .offer-announcement{padding:42px 40px 46px;border-radius:25px}
+ .glass-theme #page-study .offer-announcement h2{font-size:38px;line-height:1.9}
+}
+@media(max-width:699px){
+ .glass-theme .main-nav{background:#f4f1ecef;box-shadow:0 -7px 25px #42314712}
+ .glass-theme .main-nav::before{background:linear-gradient(transparent,#f3f0eba6)}
+ .glass-theme .main-nav a{color:#81717c}
+ .glass-theme .main-nav a[aria-current]{color:#702d44}
+ .report-compact>header{margin:0!important}
+ .report-montage{max-width:none}
+}
+
+/* Mentor headline follows the supplied red banner and two-line hierarchy. */
+.mentor-banner{margin:0 -6.82% 28px;padding:28px 6% 31px;background:radial-gradient(ellipse at 48% 105%,#b71311 0,transparent 69%),linear-gradient(110deg,#4b040e,#8d080b 49%,#44030c);text-align:left;border:0;border-radius:0}
+.glass-theme #page-study .mentor-banner .mentor-banner-intro{color:#fff4e9;font-size:clamp(17px,4.6vw,24px);line-height:1.85;font-weight:600;letter-spacing:-.3px;margin:0 0 12px}
+.glass-theme #page-study .mentor-banner-intro>span:first-child{color:#eeb48d}
+.glass-theme #page-study .mentor-banner-intro .mentor-banner-schools{color:#fff4e9;display:inline-block;font-size:.9em;font-weight:550}
+.glass-theme #page-study .mentor-banner h2{color:#fff7ef;font-size:clamp(24px,6.9vw,34px);line-height:1.6;letter-spacing:-.6px;font-weight:700;margin:0;text-wrap:balance}
+@media(min-width:700px){
+ .mentor-banner{margin:0 -45px 37px;padding:35px 45px 39px}
+ .glass-theme #page-study .mentor-banner .mentor-banner-intro{font-size:clamp(22px,2.75vw,36px);line-height:1.75;margin-bottom:15px;letter-spacing:-.8px}
+ .glass-theme #page-study .mentor-banner h2{font-size:clamp(32px,3.5vw,47px);line-height:1.55;letter-spacing:-1px}
+}

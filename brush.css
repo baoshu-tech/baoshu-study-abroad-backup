@@ -1,0 +1,113 @@
+/* The generated brush artwork is a single-color title; all other type stays Heiti. */
+.glass-theme .brush-title-text {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0,0,0,0);
+  white-space: nowrap;
+  border: 0;
+}
+.glass-theme .brush-title,
+.glass-theme .accounts-intro .brush-title,
+.glass-theme .welcome-copy .brush-title {
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto 10px;
+  padding: 0;
+  line-height: 0;
+}
+.glass-theme .brush-wordmark { display: block; width: 100%; height: auto; }
+.glass-theme #page-about .accounts-subtitle,
+.glass-theme .page .welcome-subtitle {
+  text-align: center;
+  font-size: 12px;
+  line-height: 1.85;
+  letter-spacing: .15px;
+  font-weight: 500;
+  color: #eed2b4;
+}
+.glass-theme .welcome-copy .brush-title { max-width: 500px; margin-bottom: 9px; }
+.glass-theme .accounts-stage { margin-top: 24px; }
+
+/* One uninterrupted central image; the remaining four sit in a faded rear layer. */
+.glass-theme .forbes-gallery {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  max-width: 1000px;
+  aspect-ratio: 1.3;
+  margin: 27px auto 15px;
+  background: transparent;
+}
+.glass-theme .forbes-gallery::after {
+  content: '';
+  position: absolute;
+  inset: -5% -6%;
+  z-index: 3;
+  pointer-events: none;
+  background: linear-gradient(90deg,#502238b3,transparent 27%,transparent 73%,#3d1a30b3),linear-gradient(180deg,#56233538,transparent 30%,transparent 65%,#3f182a99);
+  -webkit-mask-image: radial-gradient(ellipse, #000 40%, transparent 76%);
+  mask-image: radial-gradient(ellipse, #000 40%, transparent 76%);
+}
+.glass-theme .forbes-gallery .award-photo {
+  border: 1px solid #f6ddbd2e;
+  border-radius: 12px;
+  box-shadow: 0 8px 18px #16061038;
+}
+.glass-theme .forbes-gallery .photo-open { border-radius: 11px; }
+.glass-theme .forbes-gallery .award-photo:not(.forbes-main) {
+  width: 56%;
+  aspect-ratio: 1.6;
+  z-index: 1;
+  opacity: .5;
+  filter: saturate(.65);
+  -webkit-mask-image: radial-gradient(ellipse at center, #000 48%, #0006 85%, transparent 105%);
+  mask-image: radial-gradient(ellipse at center, #000 48%, #0006 85%, transparent 105%);
+  transform: rotate(var(--tilt));
+}
+.glass-theme .forbes-gallery .forbes-event { left: -4%; top: 0; right: auto; bottom: auto; --tilt: -9deg; }
+.glass-theme .forbes-gallery .forbes-forum { right: -4%; top: 0; left: auto; bottom: auto; --tilt: 8deg; }
+.glass-theme .forbes-gallery .forbes-international { left: -4%; bottom: 0; top: auto; right: auto; --tilt: -7deg; }
+.glass-theme .forbes-gallery .forbes-closeup { right: -4%; bottom: 0; top: auto; left: auto; --tilt: 7deg; }
+.glass-theme .forbes-gallery .forbes-main {
+  width: 88%;
+  aspect-ratio: 1.5;
+  left: 50%;
+  top: 50%;
+  right: auto;
+  bottom: auto;
+  z-index: 5;
+  opacity: 1;
+  filter: none;
+  transform: translate(-50%,-50%);
+  border: 1px solid #f9e0c373;
+  border-radius: 15px;
+  box-shadow: 0 14px 30px #14040e66,0 0 0 5px #efd3b509;
+}
+.glass-theme .forbes-gallery .forbes-main .photo-open { border-radius: 14px; }
+.glass-theme .forbes-gallery .forbes-main:is(:hover,:focus-within) { z-index: 5; transform: translate(-50%,-50%); }
+.glass-theme .forbes-gallery .award-photo:not(.forbes-main):hover { z-index: 1; transform: rotate(var(--tilt)); }
+.glass-theme .forbes-gallery .award-photo:not(.forbes-main):focus-within { z-index: 6; opacity: 1; filter: none; -webkit-mask-image: none; mask-image: none; transform: rotate(0); }
+.glass-theme .forbes-gallery .award-photo:not(.forbes-main) .photo-expand { display: none; }
+@media(max-width:359px) {
+  .glass-theme #page-about .accounts-subtitle,
+  .glass-theme .page .welcome-subtitle { font-size: 10px; }
+  .glass-theme .forbes-gallery { margin-top: 22px; }
+}
+@media(min-width:700px) {
+  .glass-theme #page-about .accounts-subtitle,
+  .glass-theme .page .welcome-subtitle { font-size: 16px; letter-spacing: .5px; }
+  .glass-theme .accounts-intro .brush-title { max-width: 620px; margin-bottom: 12px; }
+  .glass-theme .forbes-gallery { aspect-ratio: 1.65; margin-top: 35px; }
+  .glass-theme .forbes-gallery .forbes-main { width: 82%; border-radius: 22px; }
+  .glass-theme .forbes-gallery .forbes-main .photo-open { border-radius: 21px; }
+  .glass-theme .forbes-gallery .award-photo:not(.forbes-main) { width: 52%; border-radius: 17px; }
+}
+@media(prefers-reduced-motion:no-preference) {
+  .glass-theme .forbes-gallery.is-awaiting .forbes-main { opacity: 0; }
+  .glass-theme .forbes-gallery.is-revealed .forbes-main { animation: forbes-central-reveal .85s ease-out both; }
+  @keyframes forbes-central-reveal { from { opacity: 0; } to { opacity: 1; } }
+}

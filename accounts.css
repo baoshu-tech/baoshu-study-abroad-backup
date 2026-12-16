@@ -1,0 +1,55 @@
+/* The account wall follows the reference: a central phone and softly faded rows. */
+.glass-theme .accounts-intro { text-align: center; overflow: hidden; }
+.glass-theme .accounts-intro h1 { margin: 0 0 12px; font-size: 35px; font-weight: 750; letter-spacing: .5px; }
+.glass-theme #page-about .accounts-subtitle { margin: 0; color: #f3d7b5; font-size: 13px; font-weight: 550; line-height: 1.8; letter-spacing: .2px; }
+.accounts-stage { position: relative; isolation: isolate; width: 100%; max-width: 980px; aspect-ratio: 1.15; margin: 24px auto 0; }
+.accounts-wall { position: absolute; inset: 7px -2% 17px; display: grid; grid-template-columns: repeat(6,minmax(0,1fr)); grid-template-rows: repeat(3,minmax(0,1fr)); gap: 8px; filter: saturate(.78); }
+.account-tile { min-width: 0; min-height: 0; margin: 0; overflow: hidden; border: 1px solid #f7dfc32e; border-radius: 10px; opacity: .8; box-shadow: 0 5px 15px #1a061625; }
+.account-tile .photo-open { height: 100%; background: #e5d5d3; }
+.account-tile img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 18%; }
+.account-tile:focus-within { opacity: 1; outline: 2px solid #f0d0a6; outline-offset: 2px; }
+.accounts-mist { position: absolute; inset: -1px -5%; pointer-events: none; z-index: 2; background: linear-gradient(90deg,#521c327a,transparent 25%,transparent 75%,#421b347a),linear-gradient(180deg,#5e263314,transparent 65%,#441b2bd9); }
+.account-device { position: absolute; left: 50%; top: 1px; width: 38%; max-width: 190px; margin: 0; transform: translateX(-50%); z-index: 4; }
+.account-phone { position: relative; border: 5px solid #100d13; border-radius: 23px; background: #100d13; box-shadow: 0 18px 30px #16051288,0 0 0 1px #e6c7a66e,inset 0 0 0 1px #dac0b438; }
+.account-phone .photo-open { height: auto; border-radius: 17px; background: #121016; }
+.account-phone img { width: 100%; height: auto; display: block; }
+.account-phone::before { content: ''; position: absolute; top: 3px; left: 50%; width: 32%; height: 7px; transform: translateX(-50%); background: #100d13; border-radius: 0 0 7px 7px; z-index: 2; pointer-events: none; }
+.account-phone::after { content: ''; position: absolute; top: 40px; right: -7px; width: 3px; height: 27px; border-radius: 0 2px 2px 0; background: #99858b; }
+.account-device figcaption { color: #ead2b1; font-size: 8px; line-height: 1.7; white-space: nowrap; margin-top: 9px; text-align: center; letter-spacing: .4px; }
+.glass-theme .page .welcome-subtitle { font-size: 15px; letter-spacing: .2px; }
+.glass-theme #page-about .journey-carousel-section h2 { font-size: 24px; line-height: 1.65; margin-top: 9px; letter-spacing: -.4px; }
+@media(max-width:359px) {
+  .glass-theme .accounts-intro h1 { font-size: 30px; }
+  .glass-theme #page-about .accounts-subtitle { font-size: 11px; }
+  .accounts-stage { margin-top: 20px; }
+  .accounts-wall { gap: 6px; }
+  .account-tile { border-radius: 8px; }
+  .account-phone { border-width: 4px; border-radius: 20px; }
+  .account-phone .photo-open { border-radius: 15px; }
+  .account-phone::after { right: -6px; }
+  .account-device figcaption { font-size: 7px; letter-spacing: 0; }
+  .glass-theme #page-about .journey-carousel-section h2 { font-size: 22px; }
+  .glass-theme .page .welcome-subtitle { font-size: 12px; }
+}
+@media(min-width:700px) {
+  .accounts-stage { aspect-ratio: auto; height: 420px; margin-top: 30px; }
+  .accounts-wall { inset: 12px -1% 16px; gap: 12px; }
+  .account-tile { border-radius: 15px; }
+  .account-device { width: 32%; }
+  .account-phone { border-width: 6px; border-radius: 31px; }
+  .account-phone .photo-open { border-radius: 24px; }
+  .account-phone::before { height: 10px; top: 4px; }
+  .account-phone::after { right: -8px; top: 68px; height: 40px; }
+  .account-device figcaption { font-size: 10px; margin-top: 13px; }
+  .glass-theme .accounts-intro h1 { font-size: 46px; }
+  .glass-theme #page-about .accounts-subtitle { font-size: 19px; }
+  .glass-theme .page .welcome-subtitle { font-size: 19px; }
+  .glass-theme #page-about .journey-carousel-section h2 { font-size: 30px; }
+}
+@media(min-width:1050px) {
+  .accounts-stage { height: 440px; }
+  .accounts-wall { gap: 14px; }
+  .glass-theme .accounts-intro h1 { font-size: 50px; }
+  .glass-theme #page-about .accounts-subtitle { font-size: 21px; }
+  .glass-theme #page-about .journey-carousel-section h2 { font-size: 31px; }
+}
